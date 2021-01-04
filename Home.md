@@ -18,7 +18,7 @@ Altis is publicly available at [https://github.com/utcs-scea/altis](https://gith
 
 ### User Manual
 
-[Environment Setup]()
+[Environment Setup](https://github.com/utcs-scea/altis/wiki/Environment-Setup)
 
 ## Contact
 
