@@ -1,5 +1,3 @@
-# The Altis Benchmark Suite
-
 The Altis benchmark suite consists of a series of benchmark applications used to test performance and other aspects of systems with Graphics Processing Units (GPUs). Its primary focus is on NVIDIA-based devices, and on the [Compute Unified Device Architecture](https://developer.nvidia.com/CUDA-zone) (CUDA) computing platform. It is developed in [SCEA](https://github.com/utcs-scea) lab at [University of Texas at Austin](https://www.utexas.edu/).
 
 ## The Benchmarks
