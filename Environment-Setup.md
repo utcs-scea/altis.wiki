@@ -1,5 +1,3 @@
-# Environment Setup
-
 ### Dependencies
 
 There are several packages required to build Altis from source. Execute the following instructions to install these packages:
