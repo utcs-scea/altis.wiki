@@ -1,1 +1,1 @@
-test
+* [Home](https://github.com/utcs-scea/altis/wiki)
