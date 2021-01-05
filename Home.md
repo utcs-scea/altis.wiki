@@ -4,7 +4,7 @@ The Altis benchmark suite consists of a series of benchmark applications used to
 
 ## The Benchmarks
 
-The Altis benchmark suite is divided into three levels. Each level represents benchmark applications whose behaviors of interest range from low-level characteristics such as bus bandwidth to end-to-end performance of real world applications. This categorization is adopted from the [Scalable HeterOgeneous Computing](https://github.com/vetter/shoc) (SHOC) Benchmark Suite. The level structure is:
+The Altis benchmark suite is divided into three levels. Each level represents benchmark applications whose behaviors of interest range from low-level characteristics such as bus bandwidth to end-to-end performance of real world applications. This categorization is adopted from the [Scalable Heterogeneous Computing](https://github.com/vetter/shoc) (SHOC) Benchmark Suite. The level structure is:
 
 * Level 0: Measures low level characteristics of the targeted hardware. This level includes simple benchmarks such as maxflop and bus bandwidth.
 * Level 1: Includes basic parallel algorithms which are commonly seen in parallel computing and used in kernels of real applications.
