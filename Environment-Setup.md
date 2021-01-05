@@ -62,3 +62,5 @@ Change your `export LD_LIBRARY_PATH` in the `.bashrc` to the following:
 ```bash
 export LD_LIBRARY_PATH=$OPTIX_INSTALL_PATH/lib64:/usr/local/cuda/lib ${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
 ```
+
+Make sure the environment variable is recognized by logging off or run `source ~/.bashrc` for you terminal.
