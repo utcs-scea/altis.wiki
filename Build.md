@@ -21,20 +21,15 @@ cd ../..
 
 You might encounter error when trying to run `make` inside `config/cuda_device_attr_gen`. This likely is caused by the fact the code used to generate `cuda_device_attr.h` uses C++11 features and your compiler didn't turn on that option or the version is old. You might want to try adding `-std=c++11` to `g++`.
 
-Then execute the following instructions:
+Then create a `build` directory in the project root directory. Inside `build`, simply run:
 
 ```bash
-libtoolize --force
-aclocal
-autoheader
-automake --force-missing --add-missing
-autoconf
+cmake -DCMAKE_CUDA_ARCHITECTURES=$(your_SM_number)
 ```
 
-This will generate a file called `configure` which will then be used to generate the Makefile for final compilation. Finally, generate the Makefile and build Altis:
+This will generate the Makefile required for final compilation. Finally, you can build Altis by:
 
 ```bash
-bash configure DEVICE_ID=<device-id>--prefix=$ALTIS_ROOT
-make -j6
+make
 ```
 
