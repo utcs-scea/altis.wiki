@@ -1,17 +1,14 @@
 ### Dependencies
 
-There are several packages required to build Altis from source. Execute the following instructions to install these packages:
+Altis relies on CMake to generate Makefiles. The minimum required version for CMake is 3.8. On Ubuntu, simply execute the following instructions to install these packages:
 
 ```bash
-sudo apt install libtool
-sudo apt install autotools-dev
-sudo apt install automake
-sudo apt install autoconf
+sudo apt install cmake
 ```
 
 ### CUDA Installation
 
-Altis requires [CUDA](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html) to be installed in the first place. Assume you have the driver installed already, you can download the latest CUDA tooklit from [https://developer.nvidia.com/cuda-downloads](https://developer.nvidia.com/cuda-downloads). Select **runfile (local)** as the installer type. We also heard people having some success using the deb package installing approach but it may cause problems during building process so we will stick to the runfile approach. After the runfile is downloaded, execute the `cuda_<version>_linux.run` file (may require sudo). One common problem here is [NVIDIA CUDA Compiler](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html) (NVCC) included in the toolkit may be incompatible with the gcc version on the host machine. To figure out the supported GCC version for your CUDA installation, please refer to [https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html).
+Altis requires [CUDA](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html) to be installed in the first place. Assume you have the driver installed already, you can download the latest CUDA tooklit from [https://developer.nvidia.com/cuda-downloads](https://developer.nvidia.com/cuda-downloads). Select **runfile (local)** as the installer type. It possibly works using the deb package installing approach or through the Distro's repository, but it may cause problems during building process so we will stick to the runfile approach for now. After the runfile is downloaded, execute the `cuda_<version>_linux.run` file (may require sudo). One common problem here is [NVIDIA CUDA Compiler](https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html) (NVCC) included in the toolkit may be incompatible with the gcc version on the host machine. To figure out the supported GCC version for your CUDA installation, please refer to [https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html).
 
 After CUDA is successfully installed, set up the environment variable by adding the following lines to your `.bashrc` file (if you use non-bash shells then add the following lines to the corresponding configuration file).
 
@@ -29,6 +26,7 @@ export LD_LIBRARY_PATH=/usr/local/cuda/lib ${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH
 
 For more information regarding CUDA installation, please refer to [https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#runfile](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#runfile)
 
+<!---
 ### cuDNN Installation
 
 To install cuDNN, download the `tar` file from [https://developer.nvidia.com/CUDNN](https://developer.nvidia.com/CUDNN). Make sure the cuDNN version matches the CUDA version installed. We haven't tested other installation approaches so we will stick to normal cuDNN Library for Linux. After the file is downloaded, execute the following instructions:
@@ -62,5 +60,7 @@ Change your `export LD_LIBRARY_PATH` in the `.bashrc` to the following:
 ```bash
 export LD_LIBRARY_PATH=$OPTIX_INSTALL_PATH/lib64:/usr/local/cuda/lib ${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}
 ```
+-->
+
 
 Make sure the environment variable is recognized by logging off or run `source ~/.bashrc` for you terminal.
