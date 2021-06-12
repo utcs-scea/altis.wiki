@@ -44,4 +44,4 @@ Bibtex is shown below:
 
 B. Hu and C. J. Rossbach, "Altis: Modernizing GPGPU Benchmarks," 2020 IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS), Boston, MA, USA, 2020, pp. 1-11, doi: 10.1109/ISPASS48437.2020.00011.
 
-This research was supported by NSF grants CNS-1618563 and CNS-1846169.
+This work is supported by NSF grants CNS-1618563 and CNS-1846169.
