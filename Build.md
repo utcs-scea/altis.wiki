@@ -24,7 +24,7 @@ You might encounter error when trying to run `make` inside `config/cuda_device_a
 Then create a `build` directory in the project root directory. Inside `build`, simply run:
 
 ```bash
-cmake -DCMAKE_CUDA_ARCHITECTURES=$(your_SM_number)
+cmake -DCMAKE_CUDA_ARCHITECTURES=$(your_SM_number) ..
 ```
 
 This will generate the Makefile required for final compilation. Finally, you can build Altis by:
